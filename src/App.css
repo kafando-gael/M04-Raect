@@ -1,0 +1,75 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 16px;
+  text-align: center;
+  gap: 12px;
+}
+
+.headline {
+  margin: 0 0 6px;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.button {
+  border: 1px solid #c7c7c7;
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #f6f6f6;
+}
+
+.header h1 {
+  margin: 18px 0 2px;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.1;
+}
+
+.header p {
+  margin: 0;
+  color: #5b5b5b;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.main h2 {
+  margin: 6px 0 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.status {
+  font-weight: 800;
+}
+
+.chef {
+  display: block;
+  width: auto;
+  max-width: 240px;
+  border-radius: 8px;
+  background: #f2f2f2;
+}
+
+.dishes {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+  color: #444;
+  display: grid;
+  gap: 4px;
+}
